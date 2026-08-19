@@ -81,10 +81,9 @@ const FACEBOOK_URL = "https://www.facebook.com/RestaurantesLaMerced/";
 
 const CAROUSEL_SLIDES = [
   { src: "https://lamerced.com.co/wp-content/uploads/2018/07/ComboParrilla3-1024x683.jpg", label: "Platos Típicos" },
-  { src: "/images/carousel/slide-2.jpg", label: "Pastas | Lasaña" },
-  { src: "/images/carousel/slide-3.jpg", label: "Postres" },
-  { src: "/images/carousel/slide-4.jpg", label: "Pescados y Mariscos" },
-  { src: "/images/carousel/slide-5.jpg", label: "Heladería" },
+  { src: "https://lamerced.com.co/wp-content/uploads/2018/07/Pasta6-1024x683.jpg", label: "Pastas | Lasaña" },
+  { src: "https://lamerced.com.co/wp-content/uploads/2018/07/Pasta1-1024x683.jpg", label: "Pastas | Lasaña" },
+  { src: "https://lamerced.com.co/wp-content/uploads/2018/07/Parrilla1-1024x683.jpg", label: "Pastas | Lasaña" },
 ];
 
 function Eyebrow({ children }: { children: React.ReactNode }) {
